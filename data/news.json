@@ -1,9 +1,41 @@
 {
-  "lastUpdated": "2026-12-17T17:38:06.270Z",
+  "lastUpdated": "2026-12-18T03:53:34.777Z",
   "source": "auto-fetched",
   "totalFeeds": 8,
-  "itemsFetched": 83,
+  "itemsFetched": 15,
   "items": [
+    {
+      "title": "Think, SteerACT, and Verify: Orchestrating Intent-Driven Robot Systems in Real Time",
+      "link": "https://arxiv.org/abs/2612.24688",
+      "source": "arXiv CS Robotics",
+      "date": "2026-12-17",
+      "tags": [
+        "foundation-model"
+      ],
+      "summary": "arXiv:2612.24688v2 Announce Type: replace Abstract: End-to-end robot foundation models, such as vision-language-action (VLA) and world action models (WAMs), face two bottlenecks in long-horizon manipulation. First, fine-tuning pretrained backbones on robot data causes catastrophi"
+    },
+    {
+      "title": "Grounding Dexterous World Action Models in Physical Representations",
+      "link": "https://arxiv.org/abs/2612.24998",
+      "source": "arXiv CS Robotics",
+      "date": "2026-12-17",
+      "tags": [
+        "general"
+      ],
+      "summary": "arXiv:2612.24998v2 Announce Type: replace Abstract: World action models (WAMs) learn robot policies from the physical priors of video generators by jointly predicting future videos and actions, yet leave the correspondence between the two to be learned implicitly. This suffices f"
+    },
+    {
+      "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
+      "link": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
+      "source": "雷锋网",
+      "date": "2026-12-17",
+      "tags": [
+        "industrial",
+        "embodied",
+        "funding"
+      ],
+      "summary": "1000 个 Agent 自建五张 SQL 协作表，共享任务与工作笔记，完成证明的输出 Token 仅为此前方案的三分之一。&nbsp; &nbsp; 作者丨郑佳美&nbsp; &nbsp; 编辑丨岑 &nbsp; 峰&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nb"
+    },
     {
       "title": "How to win your first customers in robotics",
       "link": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
@@ -796,36 +828,6 @@
         "humanoid"
       ],
       "summary": "arXiv:2612.23708v1 Announce Type: new Abstract: As humanoids begin working among people, they must detect and anticipate whatever moves around them, and event cameras offer the microsecond resolution to do so. Yet when a humanoid walks, most events come from its own motion. Event"
-    },
-    {
-      "title": "EnvDex: Learning Dexterous Manipulation with Environmental Contacts from One Object Trajectory and Scene Geometry",
-      "link": "https://arxiv.org/abs/2612.23722",
-      "source": "arXiv CS Robotics",
-      "date": "2026-12-16",
-      "tags": [
-        "general"
-      ],
-      "summary": "arXiv:2612.23722v1 Announce Type: new Abstract: Objects that are difficult to grasp directly often require sliding or pivoting against the environment before grasping. Learning such multi-stage behaviors is challenging, as changing contacts demand coordinated finger and wrist mot"
-    },
-    {
-      "title": "SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning",
-      "link": "https://arxiv.org/abs/2612.23756",
-      "source": "arXiv CS Robotics",
-      "date": "2026-12-16",
-      "tags": [
-        "general"
-      ],
-      "summary": "arXiv:2612.23756v1 Announce Type: new Abstract: Autonomous surgical robotics has made signifi- cant progress in both ex vivo and in vivo settings. However, real-world surgical interaction data, particularly synchronized robot states, actions, and visual observations, remain scarc"
-    },
-    {
-      "title": "Learning to Walk from CAD: PPO-Based Locomotion Control for the PaiByTwo Biped",
-      "link": "https://arxiv.org/abs/2612.23809",
-      "source": "arXiv CS Robotics",
-      "date": "2026-12-16",
-      "tags": [
-        "nvidia"
-      ],
-      "summary": "arXiv:2612.23809v1 Announce Type: new Abstract: We present a pipeline that turns a mechanical CAD assembly of a 1.32m bipedal robot directly into a learned walking controller. The single-file STL of the PaiByTwo biped is segmented into rigid links, and the servo pivot axes are lo"
     }
   ]
 }
