@@ -1,9 +1,49 @@
 {
-  "lastUpdated": "2026-12-23T18:38:20.249Z",
+  "lastUpdated": "2026-12-24T04:50:53.842Z",
   "source": "auto-fetched",
   "totalFeeds": 8,
-  "itemsFetched": 108,
+  "itemsFetched": 16,
   "items": [
+    {
+      "title": "EndoWAM: A Grounded World-Action Model for Generalizable Endoscopic Navigation",
+      "link": "https://arxiv.org/abs/2608.01221",
+      "source": "arXiv CS Robotics",
+      "date": "2026-12-23",
+      "tags": [
+        "general"
+      ],
+      "summary": "arXiv:2608.01221v4 Announce Type: replace Abstract: Autonomous endoscopic navigation remains challenging due to tissue deformation, transient occlusions, and rapid viewpoint changes. Existing policies typically predict actions from current observations without explicitly modeling"
+    },
+    {
+      "title": "Forward-Facing Near-Infrared Adds Little to Colour for Farm-Machinery Traversability: A Site-Disjoint Evaluation of Sensor-Dependent Spatial Leakage",
+      "link": "https://arxiv.org/abs/2609.13265",
+      "source": "arXiv CS AI",
+      "date": "2026-12-23",
+      "tags": [
+        "general"
+      ],
+      "summary": "arXiv:2609.13265v2 Announce Type: replace-cross Abstract: Near-infrared (NIR) imaging does not consistently outperform standard color cameras for daytime agricultural traversability once spatial data leakage is eliminated. Prior benchmarks suggesting an NIR advantage used sequenc"
+    },
+    {
+      "title": "MADJEPA: Enhanced Multi-Stage Joint-Embedding Predictive Architecture for Medical Anomaly Detection",
+      "link": "https://arxiv.org/abs/2611.25194",
+      "source": "arXiv CS AI",
+      "date": "2026-12-23",
+      "tags": [
+        "general"
+      ],
+      "summary": "arXiv:2611.25194v3 Announce Type: replace-cross Abstract: Anomaly detection in medical images is a complex task, requiring the development of a robust model using only healthy patient data. Without access to labeled data, modern approaches typically employ self-supervised learnin"
+    },
+    {
+      "title": "AMODE: Action-Grounded Motion Decomposition for Efficient Visual World Models",
+      "link": "https://arxiv.org/abs/2612.15008",
+      "source": "arXiv CS AI",
+      "date": "2026-12-23",
+      "tags": [
+        "general"
+      ],
+      "summary": "arXiv:2612.15008v2 Announce Type: replace-cross Abstract: Transformer-based visual world models often process observations holistically, leading to inefficient modeling of temporally redundant visual content. This wastes model capacity, slows imagined rollouts, and can bias model"
+    },
     {
       "title": "Scaling Reinforcement Learning in World Models for Generalist Embodied Agents",
       "link": "https://arxiv.org/abs/2612.35592",
@@ -772,46 +812,6 @@
         "figure-ai"
       ],
       "summary": "arXiv:2604.11307v2 Announce Type: replace Abstract: Leveraging Multi-modal Large Language Models (MLLMs) to accelerate frontier scientific research is promising, yet how to rigorously evaluate such systems remains unclear. Existing benchmarks mainly focus on single-document under"
-    },
-    {
-      "title": "A Constrained Framework for Agentic Web Data Collection with a Page-Wide Evidence Check",
-      "link": "https://arxiv.org/abs/2607.00035",
-      "source": "arXiv CS AI",
-      "date": "2026-12-23",
-      "tags": [
-        "figure-ai"
-      ],
-      "summary": "arXiv:2607.00035v2 Announce Type: replace Abstract: We present a constrained framework for agentic web data collection that makes configuration, entry checks, execution, output gates, fallback, and review explicit. We audit 138 constructed requests, replay 30 HTML tasks on paired"
-    },
-    {
-      "title": "NeuroCRISPR: A Weight-Space Programming System via Generalized Schur-Complement Absorption",
-      "link": "https://arxiv.org/abs/2612.29914",
-      "source": "arXiv CS AI",
-      "date": "2026-12-23",
-      "tags": [
-        "humanoid"
-      ],
-      "summary": "arXiv:2612.29914v2 Announce Type: replace Abstract: We propose NeuroCRISPR, a mathematical framework for weight-space programming that uses the Schur complement to uncover and exploit functional redundancy in pretrained neural networks. Even with full weight access, it remains di"
-    },
-    {
-      "title": "SIN-Bench: Tracing Native Evidence Chains in Long-Context Multimodal Scientific Interleaved Literature",
-      "link": "https://arxiv.org/abs/2601.10108",
-      "source": "arXiv CS AI",
-      "date": "2026-12-23",
-      "tags": [
-        "figure-ai"
-      ],
-      "summary": "arXiv:2601.10108v2 Announce Type: replace-cross Abstract: Evaluating multimodal large language models (MLLMs) on long-form scientific papers requires measuring not only answer correctness, but also whether answers are supported by traceable cross-modal evidence. Existing answer-o"
-    },
-    {
-      "title": "GRACE: an Agentic AI for Particle Physics Experiment Design and Simulation",
-      "link": "https://arxiv.org/abs/2602.15039",
-      "source": "arXiv CS AI",
-      "date": "2026-12-23",
-      "tags": [
-        "figure-ai"
-      ],
-      "summary": "arXiv:2602.15039v2 Announce Type: replace-cross Abstract: We present GRACE, a simulation-native agent for autonomous experimental design in high-energy and nuclear physics. Given multimodal input in the form of a natural-language prompt or a published experimental paper, the agen"
     }
   ]
 }
