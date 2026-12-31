@@ -1,9 +1,50 @@
 {
-  "lastUpdated": "2026-12-30T19:00:23.478Z",
+  "lastUpdated": "2026-12-31T04:57:34.270Z",
   "source": "auto-fetched",
   "totalFeeds": 8,
-  "itemsFetched": 84,
+  "itemsFetched": 27,
   "items": [
+    {
+      "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+      "link": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
+      "source": "The Robot Report",
+      "date": "2026-12-30",
+      "tags": [
+        "foundation-model"
+      ],
+      "summary": "Anyware Robotics pairs foundation models with Instinct memory and Pixmo robots to turn 90% AI demos into reliable 99.9% industrial labor. The post Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI appeared first on The Robot Report."
+    },
+    {
+      "title": "TurnMimic: Preserving Hand Trajectories During Humanoid Turns",
+      "link": "https://arxiv.org/abs/2612.43292",
+      "source": "arXiv CS Robotics",
+      "date": "2026-12-30",
+      "tags": [
+        "unitree",
+        "humanoid"
+      ],
+      "summary": "arXiv:2612.43292v2 Announce Type: replace Abstract: On a humanoid with a fixed neck, looking sideways turns the shoulders and can pull both hands off course. TurnMimic edits the turn to preserve the original hand trajectories. It delays rotation when an arm approaches full extens"
+    },
+    {
+      "title": "Gamma-Zero ($\\gamma_0$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+      "link": "https://arxiv.org/abs/2612.44265",
+      "source": "arXiv CS Robotics",
+      "date": "2026-12-30",
+      "tags": [
+        "humanoid"
+      ],
+      "summary": "arXiv:2612.44265v2 Announce Type: replace Abstract: Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains"
+    },
+    {
+      "title": "MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes",
+      "link": "https://arxiv.org/abs/2612.45358",
+      "source": "arXiv CS Robotics",
+      "date": "2026-12-30",
+      "tags": [
+        "humanoid"
+      ],
+      "summary": "arXiv:2612.45358v2 Announce Type: replace Abstract: Training one whole-body humanoid tracking policy on a hundred thousand motions involves two time scales: pose error is local and correctable as it appears, while falls often stem from yaw or gait-phase drift begun seconds earlie"
+    },
     {
       "title": "An Interactive Self-driving Laboratory for Robot Component Discovery: Fingertip Design as a Case Study",
       "link": "https://arxiv.org/abs/2612.45486",
@@ -781,46 +822,6 @@
         "general"
       ],
       "summary": "arXiv:2612.42813v1 Announce Type: new Abstract: Adapting to complex traffic interactions remains challenging for vision-based end-to-end autonomous driving models. Although corrective post-training can improve planning in targeted scenarios, it may compromise previously learned b"
-    },
-    {
-      "title": "DriveMem: Graph Memory for Experience-Guided Trajectory Selection in Autonomous Driving",
-      "link": "https://arxiv.org/abs/2612.42869",
-      "source": "arXiv CS Robotics",
-      "date": "2026-12-29",
-      "tags": [
-        "general"
-      ],
-      "summary": "arXiv:2612.42869v1 Announce Type: new Abstract: Autonomous driving planners often generate multiple plausible trajectory proposals for the same scene. The challenge is to select the safest and most effective proposal when these candidates lead to different driving outcomes. We in"
-    },
-    {
-      "title": "Unsupervised Vision-Action Misbehavior Detection for Iterative Cleaning of Training Data in Autonomous Driving",
-      "link": "https://arxiv.org/abs/2612.42905",
-      "source": "arXiv CS Robotics",
-      "date": "2026-12-29",
-      "tags": [
-        "general"
-      ],
-      "summary": "arXiv:2612.42905v1 Announce Type: new Abstract: Imitation Learning for autonomous driving depends critically on high-quality expert demonstrations. However, real-world training data collection inevitably contains behavioral anomalies where visual context and human actions are mis"
-    },
-    {
-      "title": "Agentic Iterative Training of Driving Controllers on Imperfect Behaviors",
-      "link": "https://arxiv.org/abs/2612.42925",
-      "source": "arXiv CS Robotics",
-      "date": "2026-12-29",
-      "tags": [
-        "general"
-      ],
-      "summary": "arXiv:2612.42925v1 Announce Type: new Abstract: Imitation Learning for autonomous driving depends critically on the quality of training data, yet human driving data inevitably contains misbehaviors (e.g., unnecessary steering on a straight road). Identifying them through human an"
-    },
-    {
-      "title": "TACER: Verified 3D Tabletop Scene Generation for Simulation and Interaction",
-      "link": "https://arxiv.org/abs/2612.42928",
-      "source": "arXiv CS Robotics",
-      "date": "2026-12-29",
-      "tags": [
-        "embodied"
-      ],
-      "summary": "arXiv:2612.42928v1 Announce Type: new Abstract: Generating 3D tabletop scenes from images or text supports robot learning, but visual and geometric plausibility alone do not establish simulation validity or interaction usability. Existing methods largely operate on static meshes,"
     }
   ]
 }
